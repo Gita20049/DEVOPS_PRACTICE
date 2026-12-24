@@ -1,1 +1,3 @@
 I am Learning branch concept 
+I am Learning git checkout 
+Git checkout is used tom
